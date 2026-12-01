@@ -1,0 +1,24 @@
+{
+  "name": "Chat",
+  "description": "Chat en tiempo real con Relay: mensajes, salas, video y llamadas.",
+  "keywords": [
+    "relay",
+    "chat",
+    "tiempo-real"
+  ],
+  "website": "https://io.coderic.net/chat/",
+  "repository": "https://github.com/Coderic/chat",
+  "success_url": "/",
+  "formation": {
+    "web": {
+      "quantity": 1,
+      "size": "basic"
+    }
+  },
+  "buildpacks": [
+    {
+      "url": "heroku/nodejs"
+    }
+  ],
+  "stack": "heroku-24"
+}
